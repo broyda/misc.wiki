@@ -34,3 +34,15 @@ _Key ingredients: Vitamin C (Ethyl Ascorbic Acid - stablised form), Acetyl Gluco
 2. CPH Complex + Oligopeptide 0.8% Anti-Dandruff Serum (Minimalist)  
    _Key ingredients: Climbazole, Piroctone Olamine, Elestab aka Hexamidine Diisethionate, Oligopeptide-29, Propanediol Caprylate_
 
+## Hair Lotion
+1. Hair Growth Actives 18% (Minimalist)  
+   _Key ingredients: Capixyl, Redensyl, Procapil, Anagain, and Baicapil_
+2. The Ordinary Multi peptide Hair Growth Serum
+   _Key ingredients: Capixyl, Redensyl, Procapil, Anagain, Baicapil and High-Solubility Caffeine_   
+3. Genesis Anti-Hair Fall Serum (Kerastase)
+   _Key ingredients: Aminexil 1.5%, Ginger Root, Caffeine_
+
+
+   
+    
+
